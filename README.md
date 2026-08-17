@@ -1,6 +1,7 @@
-
+--------------------------------------------------------------------
                Diammi - The Diamond Fox Browser (ALPHA)
                            Version 1.0.0
+--------------------------------------------------------------------
 
 Welcome to the initial Alpha release of Diammi - The Diamond Fox Browser! 
 
