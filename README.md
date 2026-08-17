@@ -1,12 +1,12 @@
 ====================================================================
-                       DIAMMI BROWSER (ALPHA)
+               Diammi - The Diamond Fox Browser (ALPHA)
                            Version 1.0.0
 ====================================================================
 
-Welcome to the initial Alpha release of Diammi Browser! 
+Welcome to the initial Alpha release of Diammi - The Diamond Fox Browser! 
 
-Diammi Browser is a custom, lightweight WebContentsView-driven desktop 
-browser built with Electron, JavaScript, HTML, and CSS. This release 
+Diammi - The Diamond Fox Browser is a custom, lightweight WebContentsView-driven 
+desktop browser built with Electron, JavaScript, HTML, and CSS. This release 
 serves as a core foundation demonstration for testing tab architecture, 
 the customized window frame, and basic system integrations.
 
